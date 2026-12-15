@@ -1,0 +1,16 @@
+plugins { id 'application' }
+repositories { mavenCentral() }
+dependencies {
+    implementation 'org.ejml:ejml-simple:0.44.0'
+    implementation 'it.unimi.dsi:fastutil:8.5.9'
+    implementation 'org.slf4j:slf4j-api:2.0.7'
+    implementation 'org.jetbrains:annotations:24.1.0'
+    implementation 'com.google.code.gson:gson:2.10.1'
+}
+application { mainClass = 'NetworkCheck' }
+// javac follows the dependencies of the exercised solver classes only.
+compileJava {
+    def root = file(providers.gradleProperty('upstream').get())
+    options.sourcepath = files('src/main/java', new File(root, 'src/main/java'))
+    options.compilerArgs += ['-implicit:class']
+}

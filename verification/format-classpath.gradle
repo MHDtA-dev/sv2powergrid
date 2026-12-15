@@ -1,0 +1,12 @@
+// Invoke with -I against the pinned upstream checkout.
+gradle.projectsEvaluated {
+    def fabric = gradle.rootProject.project(':fabric')
+    fabric.tasks.register('boardTestClasspath') {
+        dependsOn gradle.rootProject.tasks.named('classes'), fabric.tasks.named('classes')
+        doLast {
+            def classes = gradle.rootProject.sourceSets.main.output
+            def dependencies = fabric.sourceSets.main.compileClasspath
+            new File(System.getProperty('board.classpath')).text = (classes + dependencies).asPath
+        }
+    }
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sv2powergrid"
+version = "0.1.0"
+description = "Synthesize SystemVerilog into Create: Power Grid circuit boards"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.11"
+dependencies = ["nbtlib>=2.0.4,<3"]
+
+[project.scripts]
+sv2powergrid = "sv2powergrid.cli:main"
+
+[tool.setuptools.package-data]
+sv2powergrid = ["*.json"]

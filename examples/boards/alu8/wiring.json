@@ -1,0 +1,2343 @@
+{
+  "target": "e22874b00af05500a11063aef017f579e4943993",
+  "name": "alu8",
+  "supply_voltage": 15.0,
+  "boards": [
+    {
+      "file": "board_0001.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0025,
+      "components": {
+        "relay": 5,
+        "connector": 11,
+        "via": 7
+      },
+      "nets": 12,
+      "wire_segments": 174,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 43,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0002.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.016,
+      "components": {
+        "relay": 5,
+        "connector": 8,
+        "via": 3
+      },
+      "nets": 10,
+      "wire_segments": 176,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 43,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0003.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.75,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.0165,
+      "components": {
+        "relay": 6,
+        "connector": 11,
+        "via": 5
+      },
+      "nets": 13,
+      "wire_segments": 204,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 51,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0004.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0022500000000000003,
+      "components": {
+        "relay": 5,
+        "connector": 13,
+        "via": 2
+      },
+      "nets": 14,
+      "wire_segments": 209,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 42,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0005.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.5,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.015750000000000004,
+      "components": {
+        "relay": 4,
+        "connector": 6
+      },
+      "nets": 9,
+      "wire_segments": 102,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 31,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0006.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.75,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.0165,
+      "components": {
+        "relay": 6,
+        "connector": 10,
+        "via": 3
+      },
+      "nets": 12,
+      "wire_segments": 194,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 52,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0007.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.016,
+      "components": {
+        "relay": 5,
+        "connector": 11,
+        "via": 2
+      },
+      "nets": 12,
+      "wire_segments": 140,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 44,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0008.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.75,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.0165,
+      "components": {
+        "relay": 6,
+        "connector": 12,
+        "via": 4
+      },
+      "nets": 14,
+      "wire_segments": 264,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 50,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0009.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.016,
+      "components": {
+        "relay": 5,
+        "connector": 8,
+        "via": 2
+      },
+      "nets": 11,
+      "wire_segments": 153,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 41,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0010.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0022500000000000003,
+      "components": {
+        "relay": 5,
+        "connector": 10,
+        "via": 2
+      },
+      "nets": 12,
+      "wire_segments": 186,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 41,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0011.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.75,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0025,
+      "components": {
+        "relay": 6,
+        "connector": 11,
+        "via": 5
+      },
+      "nets": 14,
+      "wire_segments": 167,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 47,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0012.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.009250000000000001,
+      "components": {
+        "relay": 5,
+        "connector": 10,
+        "via": 2
+      },
+      "nets": 13,
+      "wire_segments": 164,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 40,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0013.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0022500000000000003,
+      "components": {
+        "relay": 5,
+        "connector": 11,
+        "via": 3
+      },
+      "nets": 13,
+      "wire_segments": 161,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 40,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0014.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.75,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.009500000000000001,
+      "components": {
+        "relay": 6,
+        "connector": 12,
+        "via": 3
+      },
+      "nets": 15,
+      "wire_segments": 235,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 47,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0015.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.009250000000000001,
+      "components": {
+        "relay": 5,
+        "connector": 12,
+        "via": 9
+      },
+      "nets": 14,
+      "wire_segments": 221,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 40,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0016.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.75,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.01625,
+      "components": {
+        "relay": 6,
+        "connector": 12,
+        "via": 4
+      },
+      "nets": 15,
+      "wire_segments": 185,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 48,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0017.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.5,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0022500000000000003,
+      "components": {
+        "relay": 4,
+        "connector": 9,
+        "via": 3
+      },
+      "nets": 11,
+      "wire_segments": 130,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 33,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0018.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.75,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.0165,
+      "components": {
+        "relay": 6,
+        "connector": 8,
+        "via": 3
+      },
+      "nets": 13,
+      "wire_segments": 136,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 45,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0019.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.5,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.015750000000000004,
+      "components": {
+        "relay": 4,
+        "connector": 6
+      },
+      "nets": 9,
+      "wire_segments": 81,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 32,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0020.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.023000000000000007,
+      "components": {
+        "relay": 5,
+        "connector": 7,
+        "via": 3
+      },
+      "nets": 11,
+      "wire_segments": 183,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 39,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0021.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.75,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.01625,
+      "components": {
+        "relay": 6,
+        "connector": 12,
+        "via": 8
+      },
+      "nets": 15,
+      "wire_segments": 207,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 47,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0022.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.5,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.002,
+      "components": {
+        "relay": 4,
+        "connector": 11,
+        "via": 2
+      },
+      "nets": 12,
+      "wire_segments": 137,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 33,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0023.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.125,
+      "conservative_drop_bound_V": 0.009250000000000001,
+      "components": {
+        "relay": 5,
+        "connector": 10,
+        "via": 2
+      },
+      "nets": 13,
+      "wire_segments": 162,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 40,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0024.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.5,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.002,
+      "components": {
+        "relay": 4,
+        "connector": 10
+      },
+      "nets": 11,
+      "wire_segments": 112,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 33,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0025.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.5,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0022500000000000003,
+      "components": {
+        "relay": 4,
+        "connector": 9,
+        "via": 5
+      },
+      "nets": 11,
+      "wire_segments": 154,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 33,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0026.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0025,
+      "components": {
+        "relay": 5,
+        "connector": 10,
+        "via": 6
+      },
+      "nets": 12,
+      "wire_segments": 170,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 41,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    },
+    {
+      "file": "board_0027.nbt",
+      "supply_voltage": 15.0,
+      "estimated_total_coil_current_bound_A": 0.625,
+      "estimated_contact_current_bound_A": 0.0,
+      "conservative_drop_bound_V": 0.0022500000000000003,
+      "components": {
+        "relay": 5,
+        "connector": 11
+      },
+      "nets": 14,
+      "wire_segments": 112,
+      "board_dimensions": [
+        16,
+        16
+      ],
+      "estimated_simulator_wire_elements": 39,
+      "clocking": "Drive inputs actively and wait for relay convergence before each clock transition."
+    }
+  ],
+  "total_components": 496,
+  "digital": {
+    "clock_edges": {},
+    "supply_voltage": 15.0,
+    "component_limit": 100000,
+    "shared_word_clock_gates": 0,
+    "digital_cells": 88,
+    "flip_flops": 0,
+    "combinational_depth": 17,
+    "estimated_total_coil_current_bound_A": 17.125,
+    "estimated_contact_current_bound_A": 0.875,
+    "conservative_drop_bound_V": 0.16000000000000003,
+    "selected_netlist": "digital.json",
+    "optimization_profile": "balanced",
+    "memory_strategy": "register"
+  },
+  "junctions": [
+    {
+      "net": "N0",
+      "external": [
+        {
+          "port": "b[0]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N0"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N0"
+        }
+      ]
+    },
+    {
+      "net": "N1",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0024.nbt",
+          "terminal": "N1"
+        },
+        {
+          "board": "board_0026.nbt",
+          "terminal": "N1"
+        }
+      ]
+    },
+    {
+      "net": "N2",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0024.nbt",
+          "terminal": "N2"
+        },
+        {
+          "board": "board_0025.nbt",
+          "terminal": "N2"
+        }
+      ]
+    },
+    {
+      "net": "N4",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0025.nbt",
+          "terminal": "N4"
+        },
+        {
+          "board": "board_0026.nbt",
+          "terminal": "N4"
+        }
+      ]
+    },
+    {
+      "net": "N5",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0026.nbt",
+          "terminal": "N5"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N5"
+        }
+      ]
+    },
+    {
+      "net": "N6",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0026.nbt",
+          "terminal": "N6"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N6"
+        }
+      ]
+    },
+    {
+      "net": "N9",
+      "external": [
+        {
+          "port": "b[1]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0002.nbt",
+          "terminal": "N9"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N9"
+        }
+      ]
+    },
+    {
+      "net": "N10",
+      "external": [
+        {
+          "port": "b[2]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N10"
+        },
+        {
+          "board": "board_0024.nbt",
+          "terminal": "N10"
+        }
+      ]
+    },
+    {
+      "net": "N11",
+      "external": [
+        {
+          "port": "b[3]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N11"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N11"
+        }
+      ]
+    },
+    {
+      "net": "N12",
+      "external": [
+        {
+          "port": "b[4]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0006.nbt",
+          "terminal": "N12"
+        },
+        {
+          "board": "board_0017.nbt",
+          "terminal": "N12"
+        }
+      ]
+    },
+    {
+      "net": "N13",
+      "external": [
+        {
+          "port": "b[5]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N13"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N13"
+        }
+      ]
+    },
+    {
+      "net": "N14",
+      "external": [
+        {
+          "port": "b[6]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N14"
+        },
+        {
+          "board": "board_0010.nbt",
+          "terminal": "N14"
+        }
+      ]
+    },
+    {
+      "net": "N15",
+      "external": [
+        {
+          "port": "b[7]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N15"
+        },
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N15"
+        },
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N15"
+        }
+      ]
+    },
+    {
+      "net": "N16",
+      "external": [
+        {
+          "port": "op[0]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N16"
+        },
+        {
+          "board": "board_0010.nbt",
+          "terminal": "N16"
+        },
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N16"
+        },
+        {
+          "board": "board_0026.nbt",
+          "terminal": "N16"
+        }
+      ]
+    },
+    {
+      "net": "N17",
+      "external": [
+        {
+          "port": "op[1]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0010.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0012.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0017.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0020.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0023.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0025.nbt",
+          "terminal": "N17"
+        },
+        {
+          "board": "board_0026.nbt",
+          "terminal": "N17"
+        }
+      ]
+    },
+    {
+      "net": "N18",
+      "external": [
+        {
+          "port": "a[0]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N18"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N18"
+        }
+      ]
+    },
+    {
+      "net": "N19",
+      "external": [
+        {
+          "port": "y[0]",
+          "role": "output"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N19"
+        }
+      ]
+    },
+    {
+      "net": "N20",
+      "external": [
+        {
+          "port": "y[1]",
+          "role": "output"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0026.nbt",
+          "terminal": "N20"
+        }
+      ]
+    },
+    {
+      "net": "N21",
+      "external": [
+        {
+          "port": "y[2]",
+          "role": "output"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0023.nbt",
+          "terminal": "N21"
+        }
+      ]
+    },
+    {
+      "net": "N22",
+      "external": [
+        {
+          "port": "y[3]",
+          "role": "output"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N22"
+        }
+      ]
+    },
+    {
+      "net": "N23",
+      "external": [
+        {
+          "port": "y[4]",
+          "role": "output"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0018.nbt",
+          "terminal": "N23"
+        }
+      ]
+    },
+    {
+      "net": "N24",
+      "external": [
+        {
+          "port": "y[5]",
+          "role": "output"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N24"
+        }
+      ]
+    },
+    {
+      "net": "N25",
+      "external": [
+        {
+          "port": "y[6]",
+          "role": "output"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N25"
+        }
+      ]
+    },
+    {
+      "net": "N26",
+      "external": [
+        {
+          "port": "y[7]",
+          "role": "output"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0012.nbt",
+          "terminal": "N26"
+        }
+      ]
+    },
+    {
+      "net": "N27",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N27"
+        },
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N27"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N27"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N27"
+        },
+        {
+          "board": "board_0020.nbt",
+          "terminal": "N27"
+        },
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N27"
+        },
+        {
+          "board": "board_0024.nbt",
+          "terminal": "N27"
+        },
+        {
+          "board": "board_0026.nbt",
+          "terminal": "N27"
+        }
+      ]
+    },
+    {
+      "net": "N28",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N28"
+        },
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N28"
+        }
+      ]
+    },
+    {
+      "net": "N29",
+      "external": [
+        {
+          "port": "a[1]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0002.nbt",
+          "terminal": "N29"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N29"
+        }
+      ]
+    },
+    {
+      "net": "N30",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N30"
+        },
+        {
+          "board": "board_0002.nbt",
+          "terminal": "N30"
+        }
+      ]
+    },
+    {
+      "net": "N31",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N31"
+        },
+        {
+          "board": "board_0023.nbt",
+          "terminal": "N31"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N31"
+        }
+      ]
+    },
+    {
+      "net": "N32",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0002.nbt",
+          "terminal": "N32"
+        },
+        {
+          "board": "board_0025.nbt",
+          "terminal": "N32"
+        }
+      ]
+    },
+    {
+      "net": "N33",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0002.nbt",
+          "terminal": "N33"
+        },
+        {
+          "board": "board_0023.nbt",
+          "terminal": "N33"
+        }
+      ]
+    },
+    {
+      "net": "N34",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0002.nbt",
+          "terminal": "N34"
+        },
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N34"
+        }
+      ]
+    },
+    {
+      "net": "N35",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N35"
+        },
+        {
+          "board": "board_0024.nbt",
+          "terminal": "N35"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "N35"
+        }
+      ]
+    },
+    {
+      "net": "N36",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N36"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N36"
+        }
+      ]
+    },
+    {
+      "net": "N37",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N37"
+        },
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N37"
+        }
+      ]
+    },
+    {
+      "net": "N38",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N38"
+        },
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N38"
+        },
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N38"
+        },
+        {
+          "board": "board_0025.nbt",
+          "terminal": "N38"
+        }
+      ]
+    },
+    {
+      "net": "N39",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N39"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N39"
+        }
+      ]
+    },
+    {
+      "net": "N40",
+      "external": [
+        {
+          "port": "a[2]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N40"
+        },
+        {
+          "board": "board_0025.nbt",
+          "terminal": "N40"
+        }
+      ]
+    },
+    {
+      "net": "N41",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0003.nbt",
+          "terminal": "N41"
+        },
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N41"
+        },
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N41"
+        }
+      ]
+    },
+    {
+      "net": "N42",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N42"
+        },
+        {
+          "board": "board_0005.nbt",
+          "terminal": "N42"
+        },
+        {
+          "board": "board_0019.nbt",
+          "terminal": "N42"
+        }
+      ]
+    },
+    {
+      "net": "N43",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N43"
+        },
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N43"
+        }
+      ]
+    },
+    {
+      "net": "N44",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N44"
+        },
+        {
+          "board": "board_0020.nbt",
+          "terminal": "N44"
+        }
+      ]
+    },
+    {
+      "net": "N45",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N45"
+        },
+        {
+          "board": "board_0005.nbt",
+          "terminal": "N45"
+        },
+        {
+          "board": "board_0020.nbt",
+          "terminal": "N45"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N45"
+        }
+      ]
+    },
+    {
+      "net": "N46",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N46"
+        },
+        {
+          "board": "board_0005.nbt",
+          "terminal": "N46"
+        },
+        {
+          "board": "board_0019.nbt",
+          "terminal": "N46"
+        }
+      ]
+    },
+    {
+      "net": "N48",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0005.nbt",
+          "terminal": "N48"
+        },
+        {
+          "board": "board_0006.nbt",
+          "terminal": "N48"
+        },
+        {
+          "board": "board_0018.nbt",
+          "terminal": "N48"
+        }
+      ]
+    },
+    {
+      "net": "N49",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0006.nbt",
+          "terminal": "N49"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N49"
+        }
+      ]
+    },
+    {
+      "net": "N50",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0006.nbt",
+          "terminal": "N50"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N50"
+        },
+        {
+          "board": "board_0017.nbt",
+          "terminal": "N50"
+        }
+      ]
+    },
+    {
+      "net": "N51",
+      "external": [
+        {
+          "port": "a[3]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N51"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N51"
+        }
+      ]
+    },
+    {
+      "net": "N52",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0006.nbt",
+          "terminal": "N52"
+        },
+        {
+          "board": "board_0018.nbt",
+          "terminal": "N52"
+        }
+      ]
+    },
+    {
+      "net": "N53",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0006.nbt",
+          "terminal": "N53"
+        },
+        {
+          "board": "board_0018.nbt",
+          "terminal": "N53"
+        }
+      ]
+    },
+    {
+      "net": "N54",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0006.nbt",
+          "terminal": "N54"
+        },
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N54"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N54"
+        }
+      ]
+    },
+    {
+      "net": "N55",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N55"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N55"
+        }
+      ]
+    },
+    {
+      "net": "N56",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N56"
+        },
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N56"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N56"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N56"
+        }
+      ]
+    },
+    {
+      "net": "N57",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N57"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N57"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N57"
+        }
+      ]
+    },
+    {
+      "net": "N58",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N58"
+        },
+        {
+          "board": "board_0009.nbt",
+          "terminal": "N58"
+        }
+      ]
+    },
+    {
+      "net": "N60",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N60"
+        },
+        {
+          "board": "board_0009.nbt",
+          "terminal": "N60"
+        },
+        {
+          "board": "board_0012.nbt",
+          "terminal": "N60"
+        }
+      ]
+    },
+    {
+      "net": "N61",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N61"
+        },
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N61"
+        }
+      ]
+    },
+    {
+      "net": "N62",
+      "external": [
+        {
+          "port": "a[4]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0006.nbt",
+          "terminal": "N62"
+        },
+        {
+          "board": "board_0017.nbt",
+          "terminal": "N62"
+        }
+      ]
+    },
+    {
+      "net": "N63",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N63"
+        },
+        {
+          "board": "board_0009.nbt",
+          "terminal": "N63"
+        },
+        {
+          "board": "board_0010.nbt",
+          "terminal": "N63"
+        },
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N63"
+        }
+      ]
+    },
+    {
+      "net": "N64",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N64"
+        },
+        {
+          "board": "board_0012.nbt",
+          "terminal": "N64"
+        }
+      ]
+    },
+    {
+      "net": "N67",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0009.nbt",
+          "terminal": "N67"
+        },
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N67"
+        }
+      ]
+    },
+    {
+      "net": "N68",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0009.nbt",
+          "terminal": "N68"
+        },
+        {
+          "board": "board_0010.nbt",
+          "terminal": "N68"
+        }
+      ]
+    },
+    {
+      "net": "N69",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0010.nbt",
+          "terminal": "N69"
+        },
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N69"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N69"
+        },
+        {
+          "board": "board_0018.nbt",
+          "terminal": "N69"
+        },
+        {
+          "board": "board_0019.nbt",
+          "terminal": "N69"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N69"
+        },
+        {
+          "board": "board_0024.nbt",
+          "terminal": "N69"
+        }
+      ]
+    },
+    {
+      "net": "N70",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0010.nbt",
+          "terminal": "N70"
+        },
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N70"
+        }
+      ]
+    },
+    {
+      "net": "N71",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N71"
+        },
+        {
+          "board": "board_0012.nbt",
+          "terminal": "N71"
+        }
+      ]
+    },
+    {
+      "net": "N72",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N72"
+        },
+        {
+          "board": "board_0012.nbt",
+          "terminal": "N72"
+        }
+      ]
+    },
+    {
+      "net": "N73",
+      "external": [
+        {
+          "port": "a[5]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N73"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N73"
+        }
+      ]
+    },
+    {
+      "net": "N74",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0011.nbt",
+          "terminal": "N74"
+        },
+        {
+          "board": "board_0012.nbt",
+          "terminal": "N74"
+        }
+      ]
+    },
+    {
+      "net": "N76",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0012.nbt",
+          "terminal": "N76"
+        },
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N76"
+        }
+      ]
+    },
+    {
+      "net": "N77",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N77"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N77"
+        }
+      ]
+    },
+    {
+      "net": "N78",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N78"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N78"
+        }
+      ]
+    },
+    {
+      "net": "N79",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0013.nbt",
+          "terminal": "N79"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N79"
+        }
+      ]
+    },
+    {
+      "net": "N82",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N82"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N82"
+        }
+      ]
+    },
+    {
+      "net": "N83",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N83"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N83"
+        }
+      ]
+    },
+    {
+      "net": "N84",
+      "external": [
+        {
+          "port": "a[6]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N84"
+        },
+        {
+          "board": "board_0010.nbt",
+          "terminal": "N84"
+        }
+      ]
+    },
+    {
+      "net": "N87",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N87"
+        },
+        {
+          "board": "board_0017.nbt",
+          "terminal": "N87"
+        }
+      ]
+    },
+    {
+      "net": "N89",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0017.nbt",
+          "terminal": "N89"
+        },
+        {
+          "board": "board_0018.nbt",
+          "terminal": "N89"
+        }
+      ]
+    },
+    {
+      "net": "N94",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0019.nbt",
+          "terminal": "N94"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N94"
+        }
+      ]
+    },
+    {
+      "net": "N95",
+      "external": [
+        {
+          "port": "a[7]",
+          "role": "input"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "N95"
+        },
+        {
+          "board": "board_0004.nbt",
+          "terminal": "N95"
+        },
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N95"
+        }
+      ]
+    },
+    {
+      "net": "N101",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N101"
+        },
+        {
+          "board": "board_0023.nbt",
+          "terminal": "N101"
+        }
+      ]
+    },
+    {
+      "net": "N102",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N102"
+        },
+        {
+          "board": "board_0023.nbt",
+          "terminal": "N102"
+        }
+      ]
+    },
+    {
+      "net": "N103",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N103"
+        },
+        {
+          "board": "board_0023.nbt",
+          "terminal": "N103"
+        }
+      ]
+    },
+    {
+      "net": "N105",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0023.nbt",
+          "terminal": "N105"
+        },
+        {
+          "board": "board_0024.nbt",
+          "terminal": "N105"
+        }
+      ]
+    },
+    {
+      "net": "N113",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0007.nbt",
+          "terminal": "N113"
+        },
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N113"
+        }
+      ]
+    },
+    {
+      "net": "N115",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0008.nbt",
+          "terminal": "N115"
+        },
+        {
+          "board": "board_0009.nbt",
+          "terminal": "N115"
+        }
+      ]
+    },
+    {
+      "net": "N129",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0014.nbt",
+          "terminal": "N129"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N129"
+        }
+      ]
+    },
+    {
+      "net": "N131",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0015.nbt",
+          "terminal": "N131"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N131"
+        }
+      ]
+    },
+    {
+      "net": "N133",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0016.nbt",
+          "terminal": "N133"
+        },
+        {
+          "board": "board_0017.nbt",
+          "terminal": "N133"
+        }
+      ]
+    },
+    {
+      "net": "N141",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0020.nbt",
+          "terminal": "N141"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N141"
+        }
+      ]
+    },
+    {
+      "net": "N144",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0021.nbt",
+          "terminal": "N144"
+        },
+        {
+          "board": "board_0022.nbt",
+          "terminal": "N144"
+        }
+      ]
+    },
+    {
+      "net": "N149",
+      "external": [],
+      "terminals": [
+        {
+          "board": "board_0024.nbt",
+          "terminal": "N149"
+        },
+        {
+          "board": "board_0025.nbt",
+          "terminal": "N149"
+        }
+      ]
+    },
+    {
+      "net": "GND",
+      "external": [
+        {
+          "port": "GND",
+          "role": "supply"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0002.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0003.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0004.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0005.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0006.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0007.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0008.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0009.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0010.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0011.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0012.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0013.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0017.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0018.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0019.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0020.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0022.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0023.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0024.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0025.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0026.nbt",
+          "terminal": "GND"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "GND"
+        }
+      ]
+    },
+    {
+      "net": "VCC",
+      "external": [
+        {
+          "port": "VCC",
+          "role": "supply"
+        }
+      ],
+      "terminals": [
+        {
+          "board": "board_0001.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0002.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0003.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0004.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0005.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0006.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0007.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0008.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0009.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0010.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0011.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0012.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0013.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0014.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0015.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0016.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0017.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0018.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0019.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0020.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0021.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0022.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0023.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0024.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0025.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0026.nbt",
+          "terminal": "VCC"
+        },
+        {
+          "board": "board_0027.nbt",
+          "terminal": "VCC"
+        }
+      ]
+    }
+  ]
+}
